@@ -1,0 +1,5 @@
+OpCo,Expected outcome,Why
+Zephyr Alpha,Accepted,"On time (4 Dec), signed off, no line above both thresholds (largest variance: Capex -3.2%, QAR -1.0m)."
+Zephyr Beta,Accepted,"On time (6 Dec), signed off. Revenue (-6.2%, QAR -8.0m) and EBITDA (-5.8%, QAR -3.0m) need an explanation and both explanations are adequate (cause, amount, one-off or recurring). Capex -5.3% but only QAR -1.0m: no explanation needed."
+Zephyr Gamma,Escalate + Query,"EBITDA -13.2% (QAR -5.0m): more than 10% below budget, so escalate. The EBITDA explanation (""various factors"", ""will follow next month"") is not adequate, so also a query. Revenue exactly -5.0%: no explanation needed. Capex +9.1% but only QAR +1.0m: no explanation needed."
+Zephyr Delta,Query,"Late: submitted 8 Dec, deadline 7 Dec (1 working day late, so no escalation). Capex +30.0% (QAR +3.0m) needs an explanation and none is given. (Also no CFO sign-off: only flagged if you added that rule in the optional challenge.)"
