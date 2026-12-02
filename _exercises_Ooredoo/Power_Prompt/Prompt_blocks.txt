@@ -1,0 +1,40 @@
+PROMPT BLOCKS – copy from this file, not from the guide
+=========================================================
+
+ROUND 1
+-------
+Assess this investment proposal for the board.
+
+
+ROUND 2
+-------
+You are a senior reviewer in Zephyr Group Finance. You prepare an assessment of an investment proposal from one of our operating companies (OpCos) for the Board of Directors, who decide whether to approve it.
+
+Assess the attached proposal on: strategic fit; how realistic the key assumptions are (growth, customers, costs); the financial case (IRR, payback, NPV); the main opportunities and threats; and end with a recommendation: approve, approve with conditions, or do not approve.
+
+Be critical: your job is to find the weaknesses before the Board does.
+
+
+ROUND 3 (add below your round 2 prompt)
+-------
+Assess the proposal against the attached Capital Allocation Policy, and check its assumptions against the attached market outlook.
+
+Rules: use only figures from the attached documents. If something you need is missing, say so instead of assuming. Recalculate the key numbers yourself and show where they differ from the proposal. Check every claim in the main text against the detail elsewhere in the document, including the appendices.
+
+
+ROUND 4 (add below your round 3 block)
+-------
+Write the result as a one-page Board assessment, with exactly this structure:
+1. Recommendation: one sentence: approve, approve with conditions, or do not approve.
+2. Decision requested: one sentence on what the OpCo asks the Board to approve.
+3. Key numbers: a table with total capex, IRR against the correct hurdle rate, payback against the maximum, and revenue growth against the market. For each: the proposal's figure, your checked figure, and the source.
+4. Policy compliance: each requirement in section 4 of the policy, met or not met.
+5. Top 3 risks: what each means for the Board.
+6. Questions for the OpCo's management: at most 5.
+
+Write for a Board member with three minutes: short sentences, no jargon, amounts in USD millions. Refer to documents by their title, not their file name.
+
+
+ROUND 5 (in the chat from round 4)
+-------
+Turn the instructions I gave you in this conversation into a skill called assess-opco-investment, which I can use for any OpCo investment proposal. Include the Capital Allocation Policy as a file the skill uses.
